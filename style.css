@@ -1,0 +1,56 @@
+.sidebar{
+    background-color: rgb(1, 1, 41);
+    width: 250px;
+    height: 100vh;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+}
+.sidebar h2{
+    color: white;
+    padding-bottom: 15px;
+    margin-bottom: 11px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.sidebar .nav-link{
+      color: lightgray;
+      margin-bottom: 10px;
+      transition: 0.5s;
+      border-radius: 20px;
+}
+.sidebar .nav-link.active {
+    color: white;
+    background-color: #2563EB;
+}
+.sidebar .nav-link:hover{
+    color: white;
+     background-color: #2563EB;
+}
+.main-content {
+    padding: 30px;
+    background-color: #0c121d;
+    min-height: 100vh;
+    color: white;
+}
+.overview {
+    margin-top: 40px;
+}
+
+.overview-card {
+    background-color: #17243B;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.upcoming-assignments {
+    margin-top: 40px;
+}
+
+.assignment-card {
+    background-color: #17243B;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.view_assignments{
+    text-decoration: none;
+    color:white
+}
